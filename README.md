@@ -28,4 +28,4 @@ Nos meus projetos, cuido da interface e também do que está por trás dela: mod
 
 
 ## 📫 Contato
-[LinkedIn](https://www.linkedin.com/in/luciano-bica-oliveira-81a5943a6/) · [E-mail](euluciano2222@gmail.com)  [Celular](53 999228066)
+[LinkedIn](https://www.linkedin.com/in/luciano-bica-oliveira-81a5943a6/) · [E-mail](mailto:euluciano2222@gmail.com)  [Celular](53 999228066)
